@@ -1,0 +1,16 @@
+﻿{
+    "mcpServers":  {
+                       "hecras_agent_mcp":  {
+                                                "args":  [
+                                                             "C:\\tools\\hecras-mcp\\server.py"
+                                                         ],
+                                                "command":  "C:\\Users\\Imran\\Downloads\\AG-General\\.venv\\Scripts\\python.exe"
+                                            },
+                       "qgis_agent_mcp":  {
+                                              "args":  [
+
+                                                       ],
+                                              "command":  "C:\\Users\\Imran\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\qgis-mcp.exe"
+                                          }
+                   }
+}
