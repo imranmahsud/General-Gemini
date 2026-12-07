@@ -111,6 +111,66 @@ Governed by `cad-bim-drawing-mastery`, `architectural-plan-designer`, and `furni
 
 ---
 
+---
+
+### 8. Business Intelligence & Data Visualization
+| Tool / Platform | Purpose | Command / Installation |
+| :--- | :--- | :--- |
+| **QGIS 4.x / 3.x** | GIS mapping, cartography, elevation models | `winget install QGIS.QGIS` |
+
+---
+
+### 9. Civil, Water, Hydraulics & River Engineering
+| Tool / Package | Purpose | Installation / Command |
+| :--- | :--- | :--- |
+| **PySWMM** | US EPA Stormwater Management Model Python API | pip install pyswmm |
+| **swmmio** | Drainage network bottleneck analysis & GeoJSON export | pip install swmmio |
+| **WNTR** | US EPA Water Network Tool for Resilience (EPANET) | pip install wntr |
+| **WhiteboxTools** | Headless GIS hydrology & digital elevation processing | pip install whitebox |
+| **open_channel** | Python open-channel hydraulics (Manning, GVF, jumps) | Cloned in C:\\tools\\civil-hydraulics\\open_channel |
+| **ChannelFlowLib** | Channel geometry and Manning cross-section library | Cloned in C:\\tools\\civil-hydraulics\\ChannelFlowLib |
+| **PyQGIS Cookbook** | Automated headless QGIS scripting recipes | Cloned in C:\\tools\\qgis-civil\\qgis-cookbook |
+| **canal-and-drain-hydraulics** | Lacey alluvial regime, Kennedy CVR & drain design | Agent skill in skills/canal-and-drain-hydraulics |
+| **river-training-and-flood-protection** | Spurs, guide bunds, Lacey scour, launching apron | Agent skill in skills/river-training-and-flood-protection |
+| **civil-boq-and-cost-estimation** | CSR/NHA item rate analysis, mass-haul & BOQs | Agent skill in skills/civil-boq-and-cost-estimation |
+
+---
+
+### 10. Rust Toolchains & Agent Compilation Stack
+| Tool / Binary | Purpose | Installation / Command |
+| :--- | :--- | :--- |
+| **rust-analyzer** | Official Rust Language Server Protocol (LSP) | `rustup component add rust-analyzer` |
+| **cargo-nextest** | Isolated next-gen test runner with JSON reporting | `winget install nextest.cargo-nextest` |
+| **sccache** | Mozilla compiler cache for rapid incremental rebuilds | `winget install Mozilla.sccache` |
+| **cargo-expand** | Macro expansion debugger for derive & proc macros | `cargo binstall cargo-expand` |
+| **cargo-audit** | Vulnerability security scanner (RustSec Advisory DB) | `cargo binstall cargo-audit` |
+| **cargo-deny** | Dependency graph, licensing & crate ban auditor | `cargo binstall cargo-deny` |
+| **rust-mcp-server** | 33-tool Model Context Protocol server for Rust | Built to `~/.cargo/bin/rust-mcp-server.exe` |
+
+---
+
+### 11. Technical Report Writing & PC-1 Feasibility
+| Tool / Package | Purpose | Installation / Command |
+| :--- | :--- | :--- |
+| **Typst Compiler** | Lightning-fast markup typesetter for reports | `winget install Typst.Typst` |
+| **modern-project-report** | Engineering project report framework | `typst init @preview/modern-project-report` |
+| **reprobe / breezy-report** | Two-column and modular technical report templates | Cloned in `C:\tools\engineering-reports\` |
+
+---
+
+### 12. Media AI, Audiobook Generation & Video Localization Suite
+| Tool / Package | Purpose | Installation / Command |
+| :--- | :--- | :--- |
+| **FFmpeg** | Multimedia transcoding, muxing, audio processing & subtitle burning | `choco install ffmpeg -y` |
+| **audiblez** | Offline neural audiobook compiler from EPUB/PDF (Kokoro-82M TTS) | `pip install audiblez` & `C:\tools\media-ai\audiblez` |
+| **rembg** | Zero-cloud AI image background removal (U2-Net, ONNX Runtime) | `pip install "rembg[cpu,cli]"` & `C:\tools\media-ai\rembg` |
+| **pyVideoTrans** | Multilingual video translation, voice dubbing & subtitle sync (Whisper + Edge-TTS) | Cloned in `C:\tools\media-ai\pyvideotrans` (`uv run webui.py`) |
+| **audiblez skill** | Agent skill for neural audiobook conversion | Agent skill in `skills/audiblez` |
+| **rembg-cli skill** | Agent skill for photo background cutout | Agent skill in `skills/rembg-cli` |
+| **pyvideotrans skill** | Agent skill for video dubbing & subtitle workflows | Agent skill in `skills/pyvideotrans` |
+
+---
+
 ## 📋 Installed Chocolatey Packages Snapshot
 
 Exported directly from `docs/installed_choco_packages.txt`:

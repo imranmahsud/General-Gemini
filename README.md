@@ -26,14 +26,37 @@ This automated script installs core developer runtimes, Chocolatey packages, and
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
+Or use the dedicated Python/PowerShell restore scripts:
+```powershell
+python restore_skills.py
+# or
+powershell -ExecutionPolicy Bypass -File .\restore_skills.ps1
+```
+
 This script automatically:
 * Creates `$HOME\.gemini\config\skills` and `$HOME\.gemini\config\plugins`
-* Deploys all 39 custom skills and 8 plugins into active Antigravity/Gemini discovery paths
+* Deploys all custom skills (including Diagram Design, Impeccable, UI/UX Pro Max, Taste Skill, Understand Anything, Superpowers, Day Trader, Brand/Design systems) and 8 plugins into active Antigravity/Gemini discovery paths
+* Installs required global CLI tools (`npm install -g impeccable understand-anything-mcp`)
 * Clones QGIS civil engineering plugins (`quick_map_services` + satellite packs, `profiletool`, `Qgis2threejs`)
 * Configures the Python Civil & PC-1 Engineering virtual environment (`pandas`, `geopandas`, `scipy`, `openpyxl`, `python-docx`, `matplotlib`, `ezdxf`, `h5py`, `whitebox`)
 * Verifies developer, reverse-engineering, and CAD/BIM toolchains
 
 > 💡 **Detailed Apps Catalog:** For the full catalog of all 168 applications installed on the source system with exact winget/choco commands, see [**APPS_LIST.md**](APPS_LIST.md) and [`docs/installed_apps.csv`](docs/installed_apps.csv).
+
+---
+
+## 🎨 Anti-Slop Design, Writing & Architecture Skills (PromptiFex Suite)
+
+| Skill | Description | Primary Capabilities |
+| :--- | :--- | :--- |
+| **UI/UX PRO MAX** | Design intelligence for interfaces | Multi-framework layout, typography, UI systems |
+| **Impeccable** | Polish interfaces & eliminate bad UI patterns | Live browser inspection, anti-pattern linting, design fix loops (`impeccable` CLI v4.8) |
+| **Taste Skill (v2)** | Art direction distilled from 247 curated sites | Unstyled page avoidance, custom design directions |
+| **Humanizer** | Eliminates predictable AI tells from prose | Strips filler, rhetorical setups, formulaic triads, staged openers |
+| **Understand Anything** | Codebase & architecture knowledge graph suite | Architecture graphs, domain modeling, figma tokens, visual dashboard (`understand-anything-mcp` CLI) |
+| **Diagram Design** | Branded editorial diagrams (HTML/SVG) | 45+ diagram layouts, custom palettes, no generic Mermaid slop |
+| **Frontend Slides** | Code-driven interactive presentations | Web presentations, Chart.js, HTML slides |
+| **Stop Slop** | Writing discipline & concise technical prose | Cuts throat-clearing, active voice, authentic communication |
 
 ---
 
@@ -114,7 +137,8 @@ Integrated with `reverse-engineer-anything`, `rea-analysis-optimization`, and `r
 
 ## 📦 What's Included in this Transfer
 
-### 1. Custom Agent Skills (39 Specialized Skills)
+### 1. Custom Agent Skills
+* **Anti-Slop Design & Writing**: `diagram-design`, `impeccable`, `taste-skill`, `ui-ux-pro-max`, `humanizer`, `stop-slop`, `frontend-slides`, `understand-anything` (suite)
 * **Reverse Engineering & Security**: `reverse-engineer-anything`, `rea-analysis-optimization`, `rea-tool-design`
 * **CAD, BIM & Spatial**: `cad-bim-drawing-mastery`, `architectural-plan-designer`, `furniture-fit`, `pascal-3d`, `ai-image-generation`
 * **BigQuery & Data**: `bigquery-ai-ml`, `bigquery-bigframes`, `bigquery-data-transfer-service`, `bigquery-graph`, `bigquery-sql`, `dbt-bigquery`, `dataform-bigquery`, `data-autocleaning`, `schema-mapping`, `building-data-apps`
@@ -139,10 +163,10 @@ Whenever you make improvements or add new skills on either computer:
 powershell -ExecutionPolicy Bypass -File .\export.ps1
 git add .
 git commit -m "Update skills, apps list, and engineering tools"
-git push
+git push origin main
 ```
 And on your new laptop:
 ```powershell
-git pull
+git pull origin main
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
