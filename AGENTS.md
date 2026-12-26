@@ -67,3 +67,26 @@
   - **Primary Surface Model (DSM)**: `C:\Users\Imran\Downloads\ALOS World 3D (KP)\DSM.tif`
   - **Quality Mask**: `C:\Users\Imran\Downloads\ALOS World 3D (KP)\MSK.tif`
   - **Stack / Source Info**: `C:\Users\Imran\Downloads\ALOS World 3D (KP)\STK.tif`
+
+# Project Folder Date Modified Bump Rule
+
+- **Trigger**: Whenever you create, edit, or delete files inside a project folder.
+- **Dummy File**: `.last_modified` located directly in the project root folder.
+- **Procedure**:
+  1. Check if `.last_modified` exists in the project root folder.
+  2. If it exists, delete it first.
+  3. Create a new empty `.last_modified` file in the project root folder.
+- **Purpose**: Updates the project folder's `Date modified` timestamp on Windows/NTFS so it sorts to the top of its parent folder.
+- **Metadata**: Keep the file empty (zero bytes, no AI/tool signatures).
+
+# Universal File Delivery Rule (Blip to S25)
+
+- **Trigger**: Whenever the user asks to perform a task and then send them a file.
+- **Delivery Method**: Always send the file via **Blip** to target device **`S25`** using the Windows File Explorer context menu workflow:
+  1. Locate/select the target file in Windows File Explorer.
+  2. Right-click the file.
+  3. Click **Show more options** (in the right-click context menu, or press `Shift+F10`).
+  4. Hover/click **Blip**.
+  5. Select **`S25`** to transfer the file.
+- **Scope**: Applies universally across all projects and workspaces unless the user explicitly specifies another delivery method or target device.
+
